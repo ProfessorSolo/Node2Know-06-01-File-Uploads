@@ -6,6 +6,10 @@ const _projectOps = require("../data/projects");
 const _categoryOps = require("../data/categories");
 
 
+router.get("/", async (req, res) => {
+    res.render("admin/index");
+});
+
 // CONTACT ROUTES
 
 // Admin: contacts inbox page
